@@ -11,3 +11,10 @@ func Sub(a, b int) int {
 func Plus(a, b int) int {
 	return a + b
 }
+
+func Test(a, b int) int {
+    while a > 0 {
+        a = a+b
+    }
+	return a + b
+}
